@@ -1,0 +1,3 @@
+export default function AdminPage() {
+  return <div className="inner-page"><section className="inner-hero"><div className="section-kicker">ERTH / ADMIN</div><h1>مساحة إدارة إرث.</h1><p>لوحة الإدارة قيد التجهيز. لا تُدخل بيانات حقيقية هنا قبل إعداد المصادقة وقاعدة البيانات.</p></section><section className="section policy"><div className="admin-notice"><strong>وضع التطوير</strong><p>هذه الصفحة ليست نظام دخول ولا تمنح صلاحيات إدارية. قبل الإطلاق يجب إعداد Supabase Auth، والتحقق من الجلسة على الخادم، وتطبيق سياسات RLS واختبارها.</p></div><h2>المكوّنات المخطط لها</h2><ul><li>مراجعة طلبات الانضمام وتحديث حالتها.</li><li>إدارة المبادرات والمحتوى المنشور.</li><li>إدارة ملفات الفريق بعد موافقتهم.</li><li>سجل تدقيق للصلاحيات والتغييرات.</li></ul></section></div>;
+}
